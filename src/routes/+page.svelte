@@ -1,5 +1,5 @@
 <style>
-  :root, button {
+  :root, * {
     background-color: black;
     color: white;
   }
