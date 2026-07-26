@@ -65,6 +65,7 @@
     <button class={name} onclick={() => values.set(name, value + 50)}>+50</button>
     <button class={name} onclick={() => values.set(name, value + 100)}>+100</button>
     <img src={resolve(`/${name}.webp`)} alt="mana type icon">
-    {name} {value}
+    {value}
+    {name}
   </div>
 {/each}
