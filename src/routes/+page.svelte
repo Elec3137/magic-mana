@@ -18,23 +18,23 @@
     }
 
     &.white:active {
-      background-color: white;
+      background-color: rgb(255, 254, 215);
       color: black;
     }
     &.blue:active {
-      background-color: blue;
+      background-color: rgb(168, 222, 248);
     }
     &.black:active {
-      background-color: purple;
+      background-color: rgb(145,137,135);
     }
     &.red:active {
-      background-color: red;
+      background-color: rgb(248, 169, 142);
     }
     &.green:active {
-      background-color: green;
+      background-color: rgb(163, 220, 182);
     }
     &.colorless:active {
-      background-color: grey;
+      background-color: rgb(201, 191, 189);
     }
   }
 </style>
