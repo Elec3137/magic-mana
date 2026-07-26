@@ -10,6 +10,33 @@
   .danger {
     background-color: red;
   }
+
+  button {
+    transition: background-color 1s, color 1s;
+    &:active {
+      transition: 0s;
+    }
+
+    &.white:active {
+      background-color: white;
+      color: black;
+    }
+    &.blue:active {
+      background-color: blue;
+    }
+    &.black:active {
+      background-color: purple;
+    }
+    &.red:active {
+      background-color: red;
+    }
+    &.green:active {
+      background-color: green;
+    }
+    &.colorless:active {
+      background-color: grey;
+    }
+  }
 </style>
 
 <script lang="ts">
@@ -28,15 +55,15 @@
 
 {#each values as [name, value]}
   <div>
-    <button onclick={() => values.set(name, value - 100)}>-100</button>
-    <button onclick={() => values.set(name, value - 50)}>-50</button>
-    <button onclick={() => values.set(name, value - 10)}>-10</button>
-    <button class=padded onclick={() => values.set(name, value - 1)}>-1</button>
-    <button class=danger onclick={() => values.set(name, 0)}>RESET</button>
-    <button class=padded onclick={() => values.set(name, value + 1)}>+1</button>
-    <button onclick={() => values.set(name, value + 10)}>+10</button>
-    <button onclick={() => values.set(name, value + 50)}>+50</button>
-    <button onclick={() => values.set(name, value + 100)}>+100</button>
+    <button class={name} onclick={() => values.set(name, value - 100)}>-100</button>
+    <button class={name} onclick={() => values.set(name, value - 50)}>-50</button>
+    <button class={name} onclick={() => values.set(name, value - 10)}>-10</button>
+    <button class="padded {name}" onclick={() => values.set(name, value - 1)}>-1</button>
+    <button class="danger {name}" onclick={() => values.set(name, 0)}>RESET</button>
+    <button class="padded {name}" onclick={() => values.set(name, value + 1)}>+1</button>
+    <button class={name} onclick={() => values.set(name, value + 10)}>+10</button>
+    <button class={name} onclick={() => values.set(name, value + 50)}>+50</button>
+    <button class={name} onclick={() => values.set(name, value + 100)}>+100</button>
     <img src={resolve(`/${name}.webp`)} alt="mana type icon">
     {name} {value}
   </div>
